@@ -1,1 +1,1 @@
-# Mail Recipience API
+# E-Mail Recipience API
