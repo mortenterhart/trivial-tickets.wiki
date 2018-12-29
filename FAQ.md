@@ -1,4 +1,4 @@
-# Frequently asked Questions:
+# Frequently asked Questions
 
 ### Q: May external sources be used to create the HTML frontend (especially for the fast and nice creation of the frontend Bootstrap 4, Popper.js and JQuery)?
 
