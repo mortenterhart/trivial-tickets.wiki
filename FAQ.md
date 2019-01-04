@@ -12,11 +12,11 @@
 
 **A**: If a message is fed into the system via API, it should be appended to the correct ticket. To do this, the corresponding ticket must be searched and found. Only if no ticket can be found, a new ticket should be created. The identification is usually done by an ID in the subject of the message.
 
-### Q: Does [6.3.](Requirements#6-e-mail-recipience-over-a-rest-api) request that, for example, the subjects and descriptions of all existing tickets be checked for similarity? To what extent should effort be invested in this?
+### Q: Does [6.3](Requirements#6-e-mail-recipience-over-a-rest-api) request that, for example, the subjects and descriptions of all existing tickets be checked for similarity? To what extent should effort be invested in this?
 
 **A**: See above! A suitable procedure must be implemented. I leave it up to you to think about it.
 
-### Q: Regarding [7.](Requirements#7-e-mail-dispatch-over-a-rest-api): E-Mail dispatch over a REST-API: Should this "email queue" be persisted?
+### Q: Regarding [7](Requirements#7-e-mail-dispatch-over-a-rest-api): E-Mail dispatch over a REST-API: Should this "email queue" be persisted?
 
 **A**: No messages should be lost during a restart.
 
