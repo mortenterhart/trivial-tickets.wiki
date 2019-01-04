@@ -1,5 +1,3 @@
-# Requirements
-
 ## 1. Non-functional
 
 1. Third-party packages are not allowed. The only exception are packages which simplify the tests
