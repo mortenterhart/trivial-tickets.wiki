@@ -129,14 +129,19 @@ No parameters accepted.
 
 ```json
 {
-    "C6F88PJr3t": {
+    "GdDEFr5Bg3": {
         "from": "no-reply@trivial-tickets.com",
-        "id": "C6F88PJr3t",
-        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,
-Ihr Ticket 'NicaWCh34F' ist erfolgreich erstellt worden.
-Wenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen, nutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=[...]",
-        "subject": "[trivial-tickets] Schwierigkeiten mit PC",
-        "to": "customer@mail.com"
+        "id": "GdDEFr5Bg3",
+        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nIhr Ticket 'jEOxHA5dVP' ist erfolgreich erstellt worden.\nWenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,\nnutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22jEOxHA5dVP%22%5D%20Example%20API%20request\n-----------------------------\nKunde:      customer@example.com\nSchlüssel:  jEOxHA5dVP\nURL:        https://localhost:8443/ticket?id=jEOxHA5dVP\nBearbeiter: kein Bearbeiter zugewiesen\nStatus:     Offen\n\nBetreff: Example API request\n\nShowing an example call to the E-Mail Recipience API\n\n-----------------------------\n\nMit freundlichen Grüßen\nIhr trivial-tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
+        "subject": "[trivial-tickets] Example API request",
+        "to": "customer@example.com"
+    },
+    "Vs8KaELgC7": {
+        "from": "no-reply@trivial-tickets.com",
+        "id": "Vs8KaELgC7",
+        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nIhr Ticket 'plvGRdlTgj' ist erfolgreich erstellt worden.\nWenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,\nnutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22plvGRdlTgj%22%5D%20Example%20API%20request\n-----------------------------\nKunde:      customer@example.com\nSchlüssel:  plvGRdlTgj\nURL:        https://localhost:8443/ticket?id=plvGRdlTgj\nBearbeiter: kein Bearbeiter zugewiesen\nStatus:     Offen\n\nBetreff: Example API request\n\nShowing an example call to the E-Mail Recipience API\n\n-----------------------------\n\nMit freundlichen Grüßen\nIhr trivial-tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
+        "subject": "[trivial-tickets] Example API request",
+        "to": "customer@example.com"
     }
 }
 ```
