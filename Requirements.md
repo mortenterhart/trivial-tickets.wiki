@@ -94,7 +94,7 @@ e-mail sending service is not part of the actual task.
 3. There should be an adequate caching implemented. That means a request should not cause reading
    all files again.
 
-### 10. Configuration
+## 10. Configuration
 
 1. The configuration should completely occur with command-line options and arguments (see package
    `flag`).
