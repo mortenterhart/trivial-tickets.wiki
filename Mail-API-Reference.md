@@ -91,9 +91,9 @@ The following HTTP statuses can be returned by the API.
 | **Status** | **Reason** |
 | :----- | :----- |
 | `200 OK` | The request was processed successfully. A new ticket or answer has been created alongside with an email informing about the change. |
-| `400 Bad Request` | The request was invalid. Possible reasons: invalid JSON syntax, missing required parameters, additional parameters, mismatching parameter data types or invalid email address. |
+| `400 Bad Request` | The request was invalid. Possible reasons: invalid JSON syntax, missing required parameters, additional parameters, mismatching parameter data types or invalid email address. Note that the response is `text/plain` in this case. |
 | `405 Method Not Allowed` | The used method other than `POST` is not permitted. Use `POST` instead. |
-| `500 Internal Server Error` | There was a problem while reading the request body or while writing the ticket file. |
+| `500 Internal Server Error` | There was a problem while reading the request body or while writing the ticket file. Note that the response is `text/plain` in this case. |
 
 ### Example Request
 
@@ -185,7 +185,7 @@ The following HTTP statuses can be returned by the API.
 | :----- | :----- |
 | `200 OK` | The request could be processed succesfully. The remaining emails to be sent are returned as JSON. |
 | `405 Method Not Allowed` | The used method other than `GET` is not permitted. Use `GET` instead. |
-| `500 Internal Server Error` | An unexpected error occurred while building the JSON response. |
+| `500 Internal Server Error` | An unexpected error occurred while building the JSON response. Note that the response is `text/plain` in this case. |
 
 ### Example Request
 
@@ -255,7 +255,7 @@ Please do not respond to this e-mail.
 
 ## E-Mail Dispatch API: Verifying sent Mails
 
-
+The server saves the remaining emails in its cache. During this phase a client can retrieve the generated emails as often as necessary. An external mailing service (just like the [Trivial Tickets Command-line Tool](Command-line-Tool-Flags)) can load the server-created emails on this way and send them to their respective recipients. After the sending process the service can confirm the successful transmission by making a `POST` request to this mail verification API for each mail by applying the mail-specific id. The server then checks if the requested id belongs to an existing mail and if it does the corresponding mail is removed from the server cache. If the mail id does not exist the verification fails and an appropriate response with the result is returned.
 
 ### Request Information and Headers
 
@@ -271,13 +271,15 @@ Resource URL: `https://localhost:<PORT>/api/verifyMail` (Replace `<PORT>` with t
 
 ### Request Parameters
 
+The request is expected to be in valid JSON format. The mail `id` of a mail that is expected here can be taken from the response message of the [Fetch Mails API](#e-mail-dispatch-api-fetching-mails). They are guaranteed to be valid.
+
 | **Parameter** | **Type**  | **Required** | **Description** |
 | :-----------: | :-------: | :----------: | :------------- |
 | `id`          | string    | required     | The mail id of the mail that is verified to be sent. |
 
 ### Response Parameters
 
-
+A successful request always returns a JSON response with the following parameters. An invalid request causing a `400 Bad Request` response or a `500 Internal Server Error` response contains plain text with the error message.
 
 | **Parameter** | **Type** | **Description** |
 | :-----------: | :------: | :-------------- |
@@ -292,6 +294,36 @@ The following HTTP statuses can be returned by the API.
 | **Status** | **Reason** |
 | :----- | :----- |
 | `200 OK` | The request was successful and a verification status is returned. |
-| `400 Bad Request` | The request was invalid due to one of the following reasons: invalid JSON syntax, missing required parameters, any additional parameter or mismatching parameter data types. |
+| `400 Bad Request` | The request was invalid due to one of the following reasons: invalid JSON syntax, missing required parameters, any additional parameter or mismatching parameter data types. Note that the response is `text/plain` in this case. |
 | `405 Method Not Allowed` | The used method other than `POST` is not permitted. Use `POST` instead. |
-| `500 Internal Server Error` | An unexpected problem occurred while trying to remove the mail file. |
+| `500 Internal Server Error` | An unexpected problem occurred while trying to remove the mail file. Note that the response is `text/plain` in this case. |
+
+### Example Request
+
+```bash
+curl -v --insecure -X POST https://localhost:8443/api/verifyMail -d '{ "id": "tqlxiYe4lY" }'
+```
+
+```http
+POST /api/verifyMail HTTP/1.1
+Accept: application/json, */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Content-Length: 20
+Content-Type: application/json
+Host: localhost:8443
+
+{
+    "id": "tqlxiYe4lY"
+}
+
+HTTP/1.1 200 OK
+Content-Length: 113
+Content-Type: application/json
+Date: Tue, 05 Feb 2019 16:07:48 GMT
+
+{
+    "message": "mail 'tqlxiYe4lY' was successfully sent and deleted from server cache",
+    "verified": true
+}
+```
