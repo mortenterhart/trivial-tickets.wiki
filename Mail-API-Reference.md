@@ -216,11 +216,41 @@ Transfer-Encoding: chunked
     "HlJfbVWtu6": {
         "from": "no-reply@trivial-tickets.com",
         "id": "HlJfbVWtu6",
-        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nIhr Ticket 'aS11SPZKRb' ist erfolgreich erstellt worden.\nWenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,\nnutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt\n-----------------------------\nKunde:      worried-person@example.com\nSchlüssel:  aS11SPZKRb\nURL:        https://localhost:8443/ticket?id=aS11SPZKRb\nBearbeiter: kein Bearbeiter zugewiesen\nStatus:     Offen\n\nBetreff: Warning: Cross Site Scripting Attempt\n\nI saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).\r\n\r\nPlease fix those security issues on your site.\n\n-----------------------------\n\nMit freundlichen Grüßen\nIhr trivial-tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
+        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nIhr Ticket 'aS11SPZKRb' ist erfolgreich erstellt worden.\nWenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,\nnutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt\n-----------------------------\nKunde:      worried-person@example.com\nSchlüssel:  aS11SPZKRb\nURL:        https://localhost:8443/ticket?id=aS11SPZKRb\nBearbeiter: kein Bearbeiter zugewiesen\nStatus:     Offen\n\nBetreff: Warning: Cross Site Scripting Attempt\n\nI saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).\n\nPlease fix those security issues on your site.\n\n-----------------------------\n\nMit freundlichen Grüßen\nIhr trivial-tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
         "subject": "[trivial-tickets] Warning: Cross Site Scripting Attempt",
         "to": "worried-person@example.com"
     }
 }
+```
+
+The resulting email message looks like this:
+
+```text
+Sehr geehrter Kunde, sehr geehrte Kundin,
+
+Ihr Ticket 'aS11SPZKRb' ist erfolgreich erstellt worden.
+Wenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,
+nutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt
+-----------------------------
+Kunde:      worried-person@example.com
+Schlüssel:  aS11SPZKRb
+URL:        https://localhost:8443/ticket?id=aS11SPZKRb
+Bearbeiter: kein Bearbeiter zugewiesen
+Status:     Offen
+
+Betreff: Warning: Cross Site Scripting Attempt
+
+I saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).
+
+Please fix those security issues on your site.
+
+-----------------------------
+
+Mit freundlichen Grüßen
+Ihr trivial-tickets Team
+
+Diese Meldung wurde automatisch durch trivial-tickets.com generiert.
+Bitte antworten Sie nicht auf diese E-Mail.
 ```
 
 ## E-Mail Dispatch API: Verifying sent Mails
