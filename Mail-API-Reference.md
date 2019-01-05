@@ -43,7 +43,7 @@ The API is accessible under the following URL with the specified HTTP method and
 | URL          | `/api/receive`     |
 | Content-Type | `application/json` |
 
-**Resulting URL**: `https://localhost:<PORT>/api/receive`
+**Resulting URL**: `https://localhost:<PORT>/api/receive` (Replace `<PORT>` with the port the server is listening to)
 
 ### Sample HTTP request
 
@@ -91,7 +91,7 @@ The following HTTP statuses can be returned by the API.
 | **Status** | **Reason** |
 | :----- | :----- |
 | `200 OK` | The request was processed successfully. A new ticket or answer has been created alongside with an email informing about the change. |
-| `400 Bad Request` | The request was invalid. Possible reasons: invalid JSON syntax, missing required properties, additional properties, mismatching property data types or invalid email address. |
+| `400 Bad Request` | The request was invalid. Possible reasons: invalid JSON syntax, missing required parameters, additional parameters, mismatching parameter data types or invalid email address. |
 | `405 Method Not Allowed` | The used method other than `POST` is not permitted. Use `POST` instead. |
 | `500 Internal Server Error` | There was a problem while reading the request body or while writing the ticket file. |
 
@@ -146,7 +146,7 @@ The API uses the following URL and method whereas other methods are not permitte
 | URL          | `/api/fetchMails` |
 | Method       | `GET`             |
 
-Resource URL: `https://localhost:<PORT>/api/fetchMails`
+Resource URL: `https://localhost:<PORT>/api/fetchMails` (Replace `<PORT>` with the port the server is listening to)
 
 ### Request Parameters
 
@@ -209,14 +209,14 @@ Transfer-Encoding: chunked
     "CvjHp0bbVI": {
         "from": "no-reply@trivial-tickets.com",
         "id": "CvjHp0bbVI",
-        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nunser Mitarbeiter 'Boris Floricic' bearbeitet nun Ihr Ticket:\n\n-----------------------------\nKunde:      worried-person@example.com\nSchlüssel:  aS11SPZKRb\nURL:        https://localhost:8443/ticket?id=aS11SPZKRb\nBearbeiter: Boris Floricic (boris.floricic@trivial-tickets.com)\nStatus:     In Bearbeitung\n\nBetreff: Warning: Cross Site Scripting Attempt\n\nI saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).\r\n\r\nPlease fix those security issues on your site.\n\n-----------------------------\n\nMit freundlichen Grüßen\nIhr trivial-tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
+        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nunser Mitarbeiter 'Boris Floricic' bearbeitet nun Ihr Ticket:\n\n-----------------------------\nKunde:      worried-person@example.com\nSchlüssel:  aS11SPZKRb\nURL:        https://localhost:8443/ticket?id=aS11SPZKRb\nBearbeiter: Boris Floricic (boris.floricic@trivial-tickets.com)\nStatus:     In Bearbeitung\n\nBetreff: Warning: Cross Site Scripting Attempt\n\nI saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).\r\n\r\nPlease fix those security issues on your site.\n\n-----------------------------\n\nMit freundlichen Grüßen,\nIhr Trivial Tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
         "subject": "[trivial-tickets] Warning: Cross Site Scripting Attempt",
         "to": "worried-person@example.com"
     },
     "HlJfbVWtu6": {
         "from": "no-reply@trivial-tickets.com",
         "id": "HlJfbVWtu6",
-        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nIhr Ticket 'aS11SPZKRb' ist erfolgreich erstellt worden.\nWenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,\nnutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt\n-----------------------------\nKunde:      worried-person@example.com\nSchlüssel:  aS11SPZKRb\nURL:        https://localhost:8443/ticket?id=aS11SPZKRb\nBearbeiter: kein Bearbeiter zugewiesen\nStatus:     Offen\n\nBetreff: Warning: Cross Site Scripting Attempt\n\nI saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).\n\nPlease fix those security issues on your site.\n\n-----------------------------\n\nMit freundlichen Grüßen\nIhr trivial-tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
+        "message": "Sehr geehrter Kunde, sehr geehrte Kundin,\n\nIhr Ticket 'aS11SPZKRb' ist erfolgreich erstellt worden.\nWenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,\nnutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt\n-----------------------------\nKunde:      worried-person@example.com\nSchlüssel:  aS11SPZKRb\nURL:        https://localhost:8443/ticket?id=aS11SPZKRb\nBearbeiter: kein Bearbeiter zugewiesen\nStatus:     Offen\n\nBetreff: Warning: Cross Site Scripting Attempt\n\nI saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).\n\nPlease fix those security issues on your site.\n\n-----------------------------\n\nMit freundlichen Grüßen,\nIhr Trivial Tickets Team\n\nDiese Meldung wurde automatisch durch trivial-tickets.com generiert.\nBitte antworten Sie nicht auf diese E-Mail.",
         "subject": "[trivial-tickets] Warning: Cross Site Scripting Attempt",
         "to": "worried-person@example.com"
     }
@@ -226,19 +226,19 @@ Transfer-Encoding: chunked
 The resulting email message looks like this:
 
 ```text
-Sehr geehrter Kunde, sehr geehrte Kundin,
+Dear customer,
 
-Ihr Ticket 'aS11SPZKRb' ist erfolgreich erstellt worden.
-Wenn Sie eine neuen Kommentar zu diesem Ticket schreiben wollen,
-nutzen Sie bitte den folgenden Link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt
+Your ticket 'aS11SPZKRb' was created successfully.
+If you want to write a new comment to this ticket
+please use the following link: mailto:support@trivial-tickets.com?subject=%5BTicket%20%22aS11SPZKRb%22%5D%20Warning:%20Cross%20Site%20Scripting%20Attempt
 -----------------------------
-Kunde:      worried-person@example.com
-Schlüssel:  aS11SPZKRb
-URL:        https://localhost:8443/ticket?id=aS11SPZKRb
-Bearbeiter: kein Bearbeiter zugewiesen
-Status:     Offen
+Customer:  worried-person@example.com
+Key:       aS11SPZKRb
+URL:       https://localhost:8443/ticket?id=aS11SPZKRb
+Assignee:  no user assigned
+Status:    Open
 
-Betreff: Warning: Cross Site Scripting Attempt
+Subject: Warning: Cross Site Scripting Attempt
 
 I saw a hacker on your site trying to exploit the forms on your website with Cross Site Scripting (XSS).
 
@@ -246,23 +246,28 @@ Please fix those security issues on your site.
 
 -----------------------------
 
-Mit freundlichen Grüßen
-Ihr trivial-tickets Team
+Yours sincerely,
+Your Trivial Tickets Team
 
-Diese Meldung wurde automatisch durch trivial-tickets.com generiert.
-Bitte antworten Sie nicht auf diese E-Mail.
+This notification was generated automatically by trivial-tickets.com.
+Please do not respond to this e-mail.
 ```
 
 ## E-Mail Dispatch API: Verifying sent Mails
 
+
+
 ### Request Information and Headers
+
+This API uses the following URL and only permits `POST` requests. It expects JSON input from the caller in the request.
 
 | **Property** | **Value** |
 | :------: | :---: |
 | URL      | `/api/verifyMail` |
-| Method   | `POST` | |
+| Method   | `POST` |
+| Content-Type | `application/json` |
 
-Resource URL: `https://localhost:<PORT>/api/verifyMail`
+Resource URL: `https://localhost:<PORT>/api/verifyMail` (Replace `<PORT>` with the port the server is listening to)
 
 ### Request Parameters
 
@@ -273,12 +278,12 @@ Resource URL: `https://localhost:<PORT>/api/verifyMail`
 ### Response Parameters
 
 
+
 | **Parameter** | **Type** | **Description** |
 | :-----------: | :------: | :-------------- |
-| `verified`    | boolean  | The status if the mail could be verified to exist and could be deleted accordingly. |
+| `verified`    | boolean  | The status if the mail could be verified to exist and could be deleted accordingly.<br>`true`: The email was found on the server and could be deleted from cache.<br>`false`: The email did not exist or has already been deleted. |
 | `status`      | integer  | The HTTP response status code. |
-| `message`     | string   | A message describing the response. |
-
+| `message`     | string   | A message describing the verification status. |
 
 ### Response Statuses
 
@@ -286,6 +291,7 @@ The following HTTP statuses can be returned by the API.
 
 | **Status** | **Reason** |
 | :----- | :----- |
-| `200 OK` | The request could be processed succesfully. The remaining emails to be sent are returned as JSON. |
-| `405 Method Not Allowed` | The used method other than `GET` is not permitted. Use `GET` instead. |
-| `500 Internal Server Error` | An unexpected error occurred while building the JSON response. |
+| `200 OK` | The request was successful and a verification status is returned. |
+| `400 Bad Request` | The request was invalid due to one of the following reasons: invalid JSON syntax, missing required parameters, any additional parameter or mismatching parameter data types. |
+| `405 Method Not Allowed` | The used method other than `POST` is not permitted. Use `POST` instead. |
+| `500 Internal Server Error` | An unexpected problem occurred while trying to remove the mail file. |
