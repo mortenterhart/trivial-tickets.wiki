@@ -18,6 +18,7 @@
   * [Request Parameters](#request-parameters-2)
   * [Response Parameters](#response-parameters-2)
   * [Response Statuses](#response-statuses-2)
+  * [Example Request](#example-request-2)
 
 ## E-Mail Recipience API: Creating tickets and answers
 
