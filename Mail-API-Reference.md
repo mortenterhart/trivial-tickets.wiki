@@ -122,7 +122,7 @@ Host: localhost:8443
 
 HTTP/1.1 200 OK
 Content-Length: 43
-Content-Type: application/json
+Content-Type: application/json; charset=utf-8
 Date: Wed, 23 Feb 2019 10:27:25 GMT
 
 {
@@ -201,7 +201,7 @@ Connection: keep-alive
 Host: localhost:8443
 
 HTTP/1.1 200 OK
-Content-Type: application/json
+Content-Type: application/json; charset=utf-8
 Date: Tue, 05 Feb 2019 11:22:38 GMT
 Transfer-Encoding: chunked
 
@@ -319,7 +319,7 @@ Host: localhost:8443
 
 HTTP/1.1 200 OK
 Content-Length: 113
-Content-Type: application/json
+Content-Type: application/json; charset=utf-8
 Date: Tue, 05 Feb 2019 16:07:48 GMT
 
 {
