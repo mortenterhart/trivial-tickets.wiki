@@ -11,6 +11,7 @@
 **Information:**
 * [FAQ](FAQ)
 * [Requirements](Requirements)
+* [Mail API Reference](Mail-API-Reference)
 
 **Tools:**
 * [Generating a Coverage Report](Generating-a-Coverage-Report)
