@@ -12,9 +12,10 @@
 
 ### Information
 
+* [Mail API Reference](Mail-API-Reference)
 * [FAQ](FAQ)
 * [Requirements](Requirements)
-* [Mail API Reference](Mail-API-Reference)
+* [Submission](Submission)
 
 ### Tools
 
