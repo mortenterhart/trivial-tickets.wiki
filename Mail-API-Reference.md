@@ -325,6 +325,7 @@ Date: Tue, 05 Feb 2019 16:07:48 GMT
 
 {
     "message": "mail 'tqlxiYe4lY' was successfully sent and deleted from server cache",
+    "status": 200,
     "verified": true
 }
 ```
