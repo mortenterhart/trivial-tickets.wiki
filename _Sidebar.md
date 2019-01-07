@@ -16,6 +16,7 @@
 * [FAQ](FAQ)
 * [Requirements](Requirements)
 * [Submission](Submission)
+* [License](License)
 
 ### Tools
 
