@@ -1,24 +1,8 @@
 **Table of Contents**
 
 * [E-Mail Recipience API: Creating tickets and answers](#e-mail-recipience-api-creating-tickets-and-answers)
-  * [Request Information and Headers](#request-information-and-headers)
-  * [Sample HTTP request](#sample-http-request)
-  * [Request Parameters](#request-parameters)
-  * [Response Parameters](#response-parameters)
-  * [Response Statuses](#response-statuses)
-  * [Example Request](#example-request)
 * [E-Mail Dispatch API: Fetching Mails](#e-mail-dispatch-api-fetching-mails)
-  * [Request Information and Headers](#request-information-and-headers-1)
-  * [Request Parameters](#request-parameters-1)
-  * [Response Parameters](#response-parameters-1)
-  * [Response Statuses](#response-statuses-1)
-  * [Example Request](#example-request-1)
 * [E-Mail Dispatch API: Verifying sent Mails](#e-mail-dispatch-api-verifying-sent-mails)
-  * [Request Information and Headers](#request-information-and-headers-2)
-  * [Request Parameters](#request-parameters-2)
-  * [Response Parameters](#response-parameters-2)
-  * [Response Statuses](#response-statuses-2)
-  * [Example Request](#example-request-2)
 
 ## E-Mail Recipience API: Creating tickets and answers
 
@@ -66,7 +50,7 @@ Host: localhost:8443
 
 ### Request Parameters
 
-The parameters have to be formatted as JSON (see the [Example Request](#example-request) below). The request is examined in terms of checking for all required parameters, checking that there are no additional parameters than the defined ones, checking the parameter data types and checking the validity of the supplied email address. If any of these checks is unsuccessful the request is considered to be invalid and is aborted with a `400 Bad Request` response status.
+The parameters have to be formatted as JSON (see the :paperclip: [Example Request](#example-request) below). The request is examined in terms of checking for all required parameters, checking that there are no additional parameters than the defined ones, checking the parameter data types and checking the validity of the supplied email address. If any of these checks is unsuccessful the request is considered to be invalid and is aborted with a `400 Bad Request` response status.
 
 | **Parameter** | **Type**  | **Required** |**Description** |
 | :-----------: | :-------: | :----------: | :------------- |
@@ -151,7 +135,7 @@ Resource URL: `https://localhost:<PORT>/api/fetchMails` (Replace `<PORT>` with t
 
 ### Request Parameters
 
-No parameters accepted. Any request parameters are ignored.
+No parameters accepted. Any request parameters are ignored. See the :paperclip: [Example Request](#example-request-1) below.
 
 ### Response Parameters
 
@@ -256,7 +240,7 @@ Please do not respond to this e-mail.
 
 ## E-Mail Dispatch API: Verifying sent Mails
 
-The server saves the remaining emails in its cache. During this phase a client can retrieve the generated emails as often as necessary. An external mailing service (just like the [Trivial Tickets Command-line Tool](CLI-Usage)) can load the server-created emails on this way and send them to their respective recipients. After the sending process the service can confirm the successful transmission by making a `POST` request to this mail verification API for each mail by applying the mail-specific id. The server then checks if the requested id belongs to an existing mail and if it does the corresponding mail is removed from the server cache. If the mail id does not exist the verification fails and an appropriate response with the result is returned.
+The server saves the remaining emails in its cache. During this phase a client can retrieve the generated emails as often as necessary. An external mailing service (just like the :book: [Trivial Tickets Command-line Tool](CLI-Usage)) can load the server-created emails on this way and send them to their respective recipients. After the sending process the service can confirm the successful transmission by making a `POST` request to this mail verification API for each mail by applying the mail-specific id. The server then checks if the requested id belongs to an existing mail and if it does the corresponding mail is removed from the server cache. If the mail id does not exist the verification fails and an appropriate response with the result is returned.
 
 ### Request Information and Headers
 
@@ -272,7 +256,7 @@ Resource URL: `https://localhost:<PORT>/api/verifyMail` (Replace `<PORT>` with t
 
 ### Request Parameters
 
-The request is expected to be in valid JSON format. The mail `id` of a mail that is expected here can be taken from the response message of the [Fetch Mails API](#e-mail-dispatch-api-fetching-mails). They are guaranteed to be valid.
+The request is expected to be in valid JSON format. The mail `id` of a mail that is expected here can be taken from the response message of the :paperclip: [Fetch Mails API](#e-mail-dispatch-api-fetching-mails). They are guaranteed to be valid. See the :paperclip: [Example Request](#example-request-2) below.
 
 | **Parameter** | **Type**  | **Required** | **Description** |
 | :-----------: | :-------: | :----------: | :------------- |
