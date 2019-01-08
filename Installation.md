@@ -9,7 +9,7 @@ go get -t -v github.com/mortenterhart/trivial-tickets
 This command requires [git](https://git-scm.com) to be installed. It downloads and installs all
 project and test dependencies. For more information on how to set the `GOPATH` environment variable accordingly visit [Setting GOPATH](https://github.com/golang/go/wiki/SettingGOPATH) from the Go Wiki.
 
-The ticket system is now installed under `$GOPATH/src/github.com/mortenterhart/trivial-tickets`. Head over to [Build and Execution](Build-and-Execution) for the next steps.
+The ticket system is now installed under `$GOPATH/src/github.com/mortenterhart/trivial-tickets`. Head over to :book: [Build and Execution](Build-and-Execution) for the next steps.
 
 :warning: Please do not use the `go install` command as it puts the binary to `$GOPATH/bin` and the default
 file and directory paths get incorrect. If you do this please be aware that you always have to provide the relative paths to the resource folders via command-line flags (see [Server Usage](Server-Usage) for more information).
