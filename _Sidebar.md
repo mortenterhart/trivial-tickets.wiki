@@ -9,6 +9,7 @@
 
 * [Server Usage](Server-Usage)
 * [CLI Usage](CLI-Usage)
+* [Web Surface Usage](Web-Surface-Usage)
 
 ### Information
 
