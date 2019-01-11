@@ -1,5 +1,7 @@
 ## Navigation
 
+* [Home](Home)
+
 ### Getting started
 
 * [Installation](Installation)
