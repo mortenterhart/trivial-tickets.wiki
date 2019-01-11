@@ -16,8 +16,8 @@
 ### Information
 
 * [Mail API Reference](Mail-API-Reference)
-* [FAQ](FAQ)
 * [Requirements](Requirements)
+* [FAQ](FAQ)
 * [Submission](Submission)
 * [License](License)
 
