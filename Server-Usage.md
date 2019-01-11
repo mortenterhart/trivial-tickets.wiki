@@ -19,7 +19,7 @@ such as the port and file or directory paths to important resources.
 
 Specify the port on which the web server will be launched. On startup
 a message with the server's URL will be shown. The `PORT` is a 16
-bit unsigned integer (0 < `PORT` <= 65536) and should not be used
+bit unsigned integer (0 < `PORT` &le; 65536) and should not be used
 by another process. If the specified port is blocked the server
 throws an error at startup.
 
@@ -88,10 +88,10 @@ The logging options alter the way messages are logged to the console.
 Specify the level of logging. The given `LEVEL` can be one of the
 following:
 
-* `info`: display all log messages (recommended) * `warning`: display
-only warnings, errors and fatal errors * `error`: display only
-errors and fatal errors * `fatal`: display only fatal errors (not
-recommended)
+* `info`: display all log messages (recommended)
+* `warning`: display only warnings, errors and fatal errors
+* `error`: display only errors and fatal errors
+* `fatal`: display only fatal errors (not recommended)
 
 Fatal errors are always logged and cause the server to shutdown
 directly. Therefore it is not advised to set the log level to

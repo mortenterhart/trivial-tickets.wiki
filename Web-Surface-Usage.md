@@ -15,15 +15,15 @@ a comment to an existing ticket.
 
 The following operations can be performed using the web interface:
 
-- [Log into the System](#log-into-the-system)
-- [Logout of the System](#logout-of-the-system)
-- [Create a new Ticket](#create-a-new-ticket)
-- [Assign a user to a Ticket](#assign-a-user-to-a-ticket)
-- [View Tickets](#view-tickets)
-- [Change the Status of a Ticket](#change-the-status-of-a-ticket)
-- [Merge Tickets](#merge-tickets)
-- [Activate the Vacation Mode](#activate-the-vacation-mode)
-- [Remark on the Field _Reply Type_](#remark-on-the-field-reply-type)
+* [Log into the System](#log-into-the-system)
+* [Logout of the System](#logout-of-the-system)
+* [Create a new Ticket](#create-a-new-ticket)
+* [Assign a user to a Ticket](#assign-a-user-to-a-ticket)
+* [View Tickets](#view-tickets)
+* [Change the Status of a Ticket](#change-the-status-of-a-ticket)
+* [Merge Tickets](#merge-tickets)
+* [Activate the Vacation Mode](#activate-the-vacation-mode)
+* [Remark on the Field _Reply Type_](#remark-on-the-field-reply-type)
 
 ## Log into the System
 
@@ -90,9 +90,9 @@ parameter. This is described in
 
 There are three different processing statuses for a ticket:
 
-* **Open** (The ticket is not assigned yet) * **In Progress** (The
-ticket is assigned and being processed) * **Closed** (The ticket
-has been processed and is closed)
+* **Open** (The ticket is not assigned yet)
+* **In Progress** (The ticket is assigned and being processed)
+* **Closed** (The ticket has been processed and is closed)
 
 A user can change the status of the tickets assigned to him at any
 time by opening the ticket and selecting the status from a selection

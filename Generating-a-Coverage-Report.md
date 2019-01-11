@@ -36,8 +36,9 @@ Specify code checks to be run by `go vet` before the actual tests.
 `LIST` is a comma-separated list of check names. Special values of
 `LIST` include:
 
-* `all`: run all checks * `default`: selects all checks that are
-assumed to be always worth * `off`: no checks are done by `go vet`
+* `all`: run all checks
+* `default`: selects all checks that are assumed to be always worth
+* `off`: no checks are done by `go vet`
 
 The default for `LIST` is `default`. Look at the options documented
 at `go tool vet -help` for a complete list of checks.
@@ -47,9 +48,10 @@ at `go tool vet -help` for a complete list of checks.
 Set the mode for coverage analysis for the packages being tested.
 `MODE` can be one of the following:
 
-* `set`: test which statements run * `count`: test how often a
-statement runs * `atomic`: count runs of a statement, but correct
-in multithreaded tests (significantly more expensive)
+* `set`: test which statements run
+* `count`: test how often a statement runs
+* `atomic`: count runs of a statement, but correct in multithreaded tests
+  (significantly more expensive)
 
 The default for `MODE` is `atomic`.
 
