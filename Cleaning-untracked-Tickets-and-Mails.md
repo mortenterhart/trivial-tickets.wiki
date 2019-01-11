@@ -1,19 +1,35 @@
-Occasionally, the server will create new tickets and mails according to requirements. If a ticket is created or updated it is written to its own file. Likewise, e-mails are generated on creation or update of a ticket which are also saved in their own files. These files are usually located under `files/tickets` and `files/mails`, unless otherwise specified by command-line flags.
+Occasionally, the server will create new tickets and mails according to
+requirements. If a ticket is created or updated it is written to its own file.
+Likewise, e-mails are generated on creation or update of a ticket which are also
+saved in their own files. These files are usually located under `files/tickets`
+and `files/mails`, unless otherwise specified by command-line flags.
 
-The repository contains some predefined tickets as examples that are loaded by the web server on startup. These tickets are tracked by Git and all other ticket and mail files are ignored. This way the repository can be kept clean.
+The repository contains some predefined tickets as examples that are loaded by
+the web server on startup. These tickets are tracked by Git and all other ticket
+and mail files are ignored. This way the repository can be kept clean.
 
-If required, the tickets and mails not tracked by Git can be easily removed by the script `cleanupUntrackedTickets.sh`. It should be called on the command-line and prompts for confirmation of the removal. If the confirmation is successful all untracked tickets and mails will be deleted. The script offers some command-line options which change the way files are going to be deleted.
+If required, the tickets and mails not tracked by Git can be easily removed by
+the script `cleanupUntrackedTickets.sh`. It should be called on the command-line
+and prompts for confirmation of the removal. If the confirmation is successful
+all untracked tickets and mails will be deleted. The script offers some
+command-line options which change the way files are going to be deleted.
 
 ## Usage
 
 `cleanupUntrackedTickets.sh [option(s)]`
 
-Delete untracked tickets and mails from server cache in `files/tickets` and `files/mails` to revert the server to its original state. Before deletion, the user is prompted to confirm the removal. Note that only files with `.json` extension (matching `*.json`) are considered to be removed.
+Delete untracked tickets and mails from server cache in `files/tickets` and
+`files/mails` to revert the server to its original state. Before deletion, the
+user is prompted to confirm the removal. Note that only files with `.json`
+extension (matching `*.json`) are considered to be removed.
 
-The confirmation prompt offers some commands which decide whether to continue the deletion or not:
+The confirmation prompt offers some commands which decide whether to continue
+the deletion or not:
 
-* `y`: Confirm and continue the deletion (if `--interactive` was supplied the menu will be shown before deletion)
-* `n`: Show which files would be removed and return to the prompt (same as `--dry-run`)
+* `y`: Confirm and continue the deletion (if `--interactive` was supplied the
+  menu will be shown before deletion)
+* `n`: Show which files would be removed and return to the prompt (same as
+  `--dry-run`)
 * `q`: Quit
 * `*`: Any other input aborts the deletion
 
@@ -21,7 +37,9 @@ If no untracked files matching the patterns are found, the script exits.
 
 ## Options
 
-The following options configure the process of removal and are optional. Mandatory arguments to long options are also mandatory for short options. Long options may be abbreviated as long as they do not get ambiguous.
+The following options configure the process of removal and are optional.
+Mandatory arguments to long options are also mandatory for short options.
+Long options may be abbreviated as long as they do not get ambiguous.
 
 ### `-n`, `--dry-run`
 
@@ -41,7 +59,9 @@ Display a help text and exit.
 
 ### `-i`, `--interactive`
 
-Delete files using an interactive menu. The menu lists all files ready to be deleted and there are options on excluding files based on a filter pattern and other options too. The menu is displayed after the initial confirmation succeded.
+Delete files using an interactive menu. The menu lists all files ready to be
+deleted and there are options on excluding files based on a filter pattern and
+other options too. The menu is displayed after the initial confirmation succeded.
 
 ### `-q`, `--quiet`
 
