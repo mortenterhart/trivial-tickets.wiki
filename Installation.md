@@ -6,7 +6,7 @@ and system requirements. Set the `GOPATH` environment variable to
 your desired location and then execute
 
 ```bash
-go get -t -v github.com/mortenterhart/trivial-tickets
+go get -u -v github.com/mortenterhart/trivial-tickets
 ```
 
 This command requires [git](https://git-scm.com) to be installed.

@@ -1,16 +1,16 @@
 ## Executing the server
 
 To build the ticket system, you can run the following command from the
-`cmd/ticketsystem` folder:
+repository's root folder:
 
 ```bash
-go build ticketsystem.go
+go build "./cmd/ticketsystem"
 ```
 
 Make sure to build the executable from the mentioned directory so that
 the default paths still apply correctly. Your binary should be located
-under `cmd/ticketsystem/ticketsystem[.exe]` then which can be executed
-with
+at `ticketsystem` or `ticketsystem.exe` depending on your operating
+system then which can be executed with
 
 ```bash
 ./ticketsystem [options]

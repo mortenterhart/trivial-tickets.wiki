@@ -20,7 +20,7 @@ system.
 The command-line tool can be built in the same way than the server by executing
 
 ```bash
-go build cmd/commandLineTool/commandLineTool.go
+go build ./cmd/commandLineTool
 ```
 
 from the project's root directory. A better option is to use the attached start
@@ -61,7 +61,7 @@ Use another host name or IP address for the server the client is connecting to.
 ### `-port <PORT>`
 
 Specify the port the server listens to. The `PORT` argument has to be a 16 bit
-unsigned integer (0 < `PORT` &le; 65536) and has to match the server port.
+unsigned integer (0 < `PORT` &le; 65535) and has to match the server port.
 
 **Default**: `8443`
 

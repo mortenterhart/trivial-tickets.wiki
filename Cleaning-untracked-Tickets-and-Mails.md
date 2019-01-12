@@ -63,6 +63,26 @@ Delete files using an interactive menu. The menu lists all files ready to be
 deleted and there are options on excluding files based on a filter pattern and
 other options too. The menu is displayed after the initial confirmation succeded.
 
+### `-m`, `--mail-dir=<DIR>`
+
+Specify another directory to search for untracked mail files. The directory in
+the `DIR` argument has to exist and needs to point to a directory inside the
+Trivial Tickets Git repository. Otherwise it cannot be determined if files are
+already tracked by Git. The directory should be the same than the one that the
+server uses for its mails, otherwise the script may delete wrong files which
+causes data loss. First, make sure you are removing the desired files by using
+either the `--dry-run` option or the `n` command in the prompt.
+
 ### `-q`, `--quiet`
 
 Do not print the file paths as they are removed.
+
+### `-t`, `--ticket-dir=<DIR>`
+
+Specify another directory to search for untracked ticket files. The directory in
+the `DIR` argument has to exist and needs to point to a directory inside the
+Trivial Tickets Git repository. Otherwise it cannot be determined if files are
+already tracked by Git. The directory should be the same than the one that the
+server uses for its tickets, otherwise the script may delete wrong files which
+causes data loss. First, make sure you are removing the desired files by using
+either the `--dry-run` option or the `n` command in the prompt.

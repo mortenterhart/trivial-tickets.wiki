@@ -19,7 +19,7 @@ such as the port and file or directory paths to important resources.
 
 Specify the port on which the web server will be launched. On startup
 a message with the server's URL will be shown. The `PORT` is a 16
-bit unsigned integer (0 < `PORT` &le; 65536) and should not be used
+bit unsigned integer (0 < `PORT` &le; 65535) and should not be used
 by another process. If the specified port is blocked the server
 throws an error at startup.
 
@@ -33,7 +33,7 @@ otherwise it is created on startup automatically. Note that the
 path has to be relative to the current working directory. The
 `*.json` files in this directory have to contain valid JSON content.
 
-**Default**: `../../files/tickets`
+**Default**: `./files/tickets`
 
 ### `-users <FILE>`
 
@@ -41,7 +41,7 @@ Change the default path to the users file. The `FILE` argument has
 to be an existing JSON file with user definitions. Note that the
 path has to be relative to the current working directory.
 
-**Default**: `../../files/users/users.json`
+**Default**: `./files/users/users.json`
 
 ### `-mails <DIR>`
 
@@ -52,7 +52,7 @@ automatically.  Note that the path has to be relative to the current
 working directory. If `DIR` already contains `*.json` files they
 have to contain valid JSON format.
 
-**Default**: `../../files/mails`
+**Default**: `./files/mails`
 
 ### `-cert <FILE>`
 
@@ -60,7 +60,7 @@ Set the path to the SSL server certificate. The `FILE` argument has
 to be an existing file with a valid SSL certificate. Note that the
 path has to be relative to the current working directory.
 
-**Default**: `../../ssl/server.cert`
+**Default**: `./ssl/server.cert`
 
 ### `-key <FILE>`
 
@@ -68,7 +68,7 @@ Set the path to the SSL server key. The `FILE` argument has to be
 an existing file with a valid SSL public key. Note that the path
 has to be relative to the current working directory.
 
-**Default**: `../../ssl/server.key`
+**Default**: `./ssl/server.key`
 
 ### `-web <DIR>`
 
@@ -77,7 +77,7 @@ to be an existing directory and should match the templates path and
 static paths pointing to the server resources (such as
 `/static/js/ticketsystem.js`).
 
-**Default**: `../../www`
+**Default**: `./www`
 
 ## Logging options
 

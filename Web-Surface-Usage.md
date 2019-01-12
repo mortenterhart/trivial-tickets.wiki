@@ -18,7 +18,7 @@ The following operations can be performed using the web interface:
 * [Log into the System](#log-into-the-system)
 * [Logout of the System](#logout-of-the-system)
 * [Create a new Ticket](#create-a-new-ticket)
-* [Assign a user to a Ticket](#assign-a-user-to-a-ticket)
+* [Assign a User to a Ticket](#assign-a-user-to-a-ticket)
 * [View Tickets](#view-tickets)
 * [Change the Status of a Ticket](#change-the-status-of-a-ticket)
 * [Merge Tickets](#merge-tickets)
@@ -63,7 +63,7 @@ to the Mail API (see :book: [Mail API Reference](Mail-API-Reference)
 for more information). Registered users can create tickets by
 selecting <kbd>Create ticket</kbd> in the navigation.
 
-## Assign a user to a Ticket
+## Assign a User to a Ticket
 
 This action can only be performed by registered users in the web
 interface. For this purpose, a user can be selected from a selection
