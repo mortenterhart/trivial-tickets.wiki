@@ -10,7 +10,7 @@ are documented here.
 Most of the features contained in this Wiki are also documented in
 the User Manual:
 
-:closed_book: [Ticketsystem User Manual DE](https://github.com/mortenterhart/trivial-tickets/blob/master/Ticketsystem_User_Manual_DE.pdf).
+:closed_book: [Ticketsystem User Manual DE](https://mortenterhart.github.io/trivial-tickets/docs/Ticketsystem_User_Manual_DE.pdf).
 
 Note that the User Manual is currently only available in German
 language. An English version may follow.

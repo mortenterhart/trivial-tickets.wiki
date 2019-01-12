@@ -20,7 +20,7 @@ system.
 The command-line tool can be built in the same way than the server by executing
 
 ```bash
-go build ./cmd/commandLineTool
+go build ./cmd/command_line_tool
 ```
 
 from the project's root directory. A better option is to use the attached start
@@ -39,7 +39,7 @@ list of available options.
 The command-line tool can be run in the following way:
 
 ```bash
-./commandLineTool [options]
+./command_line_tool [options]
 ```
 
 If the command-line tool is started without options, the user is guided by an
