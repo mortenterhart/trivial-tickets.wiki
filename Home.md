@@ -8,7 +8,8 @@ FAQ to the Requirements). Lastly, additional tools and their usage
 are documented here.
 
 Most of the features contained in this Wiki are also documented in
-the User Manual:<br>
+the User Manual:
+
 :closed_book: [Ticketsystem User Manual DE](https://github.com/mortenterhart/trivial-tickets/blob/master/Ticketsystem_User_Manual_DE.pdf).
 
 Note that the User Manual is currently only available in German
